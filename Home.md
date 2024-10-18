@@ -8,5 +8,7 @@ The rules are deliberately opinionated and reflect my own software development p
 
 The rules are language agnostic. Applying them is always important, but becomes even more important as your development language becomes less constrained. 
 
+Your colleagues and your future self will (eventually) thank you for following the rules.
+
 [[The Rules]]
 
