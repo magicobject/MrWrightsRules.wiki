@@ -7,3 +7,5 @@ In software development we often see this effect in the development of proofs-of
 How do we stop this happening? The answer is for all developers to use best professional practice all the time. If this had happened in the first place the initial prototype would have been delivered quicker with fewer bugs and better design. The team could have agreed on technical debt with the Product Owner and would have a plan to reduce it. Lead engineers would have thought about non-functional requirements like security and performance and there would be plans in place to address any issues. A build and delivery pipeline would be in place to ensure that the team could release several times each day and that each release was covered by a test suite which stopped the build if functional or non-functional defects were found.
 
 Instead of running around like headless chickens the tester/testers would be contributing to the product backlog and estimation and signing off releases with any minimally required manual testing.
+
+There are no short-cuts - just do the job properly.
