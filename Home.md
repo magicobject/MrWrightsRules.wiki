@@ -2,7 +2,7 @@
 
 ## Introduction
 
-These are rules to follow garnered by 40 years of software development experience. The rules themselves are succinct but if you click through on the rules you can find a description of the reasons for the rule. Often a rule will have deep underlying reasoning that may not be immediately obvious to the reader. So click down to get a better understanding of the rationale for the rule.
+These are rules to follow were garnered by 40 years of software development experience. The rules themselves are succinct, and condense deep truths. If you click through on the rules you can find a description of the underlying reasons for the rule, which may not be immediately obvious. So click down to get a better understanding of the rationale for the rule.
 
 The rules are deliberately opinionated and reflect my own software development philosophy. 
 
