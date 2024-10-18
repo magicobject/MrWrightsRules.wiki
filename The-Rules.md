@@ -1,4 +1,4 @@
-1. There are no short-cuts so do the job properly
+1. [There are no short-cuts so do the job properly](Rule 1)
 1. All code is first class code, including test code, so make it easy for other people to read and understand
 1. Code for other people not just for solutions. Choose good file, class, method, and function names
 1. Prefer functional programming but use OO
