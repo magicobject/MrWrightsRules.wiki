@@ -11,4 +11,4 @@ How do we stop this happening? The answer is for all developers to use best prof
 Instead of running around like headless chickens the tester/testers sould be contributing to the product backlog and estimation including all testing requirements, and signing off releases with any minimally required manual testing.
 
 * There are no short-cuts - just do the job properly
-* _Always_ produce your best work so your best work becomes muscle memory
+* _Always_ produce your best work, to the highest standards, so your best work becomes muscle memory. This will prevent you from producing oceans of technical debt
