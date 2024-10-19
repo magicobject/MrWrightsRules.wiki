@@ -1,4 +1,4 @@
-# Welcome to MrWrightsRules!
+# Welcome to MrWrightsRules
 
 ## Introduction
 
