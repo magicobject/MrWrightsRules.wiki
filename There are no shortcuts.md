@@ -1,9 +1,3 @@
----
-noteId: "d339be408f0511ef80c23f22dd35b0d4"
-tags: []
-
----
-
 # Rule 1
 
 ## There are no shortcuts
