@@ -6,7 +6,7 @@ Mode code is write optimised. The author just wanted to get their story points i
 
 ### Program with intent
 
-It is perfectly possible to write doce that does not do what you intended or does not correctly address an edge case.
+It is perfectly possible to write code that does not do what you intended or does not correctly address an edge case.
 
 * Good comments are important - you can not express intent purely in the code: some external source of intent is needed
 * Be clear about what your code is going to do
