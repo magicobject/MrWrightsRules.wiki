@@ -25,4 +25,4 @@ Use DocBlocks to explain the purpose and context of the source file and the purp
 ### Remember
 
 * Code is read far more frequently than it is written so make it easy to read and understand
-* Give some external frame of reference apart for the code itself to explain your intent - never leave another developer thinking "What did the author(s) really intend"
+* Give some external frame of reference apart from the executable code to explain your intent - never leave another developer thinking "What did the author(s) really intend"
