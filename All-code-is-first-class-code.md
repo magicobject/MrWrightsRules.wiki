@@ -6,7 +6,7 @@ What is code for? If you think its just to solve a problem you may have missed s
 
 There is a problem in the name "code". If what developers do is "coded" is some sense i.e. not immediately obvious to the reader then there is significant danger that anyone reading the code will misunderstand it, and that includes the author of the code him/herself.
 
-Code exists primarily to convey a technical solution to other people's minds. If it fails to do that then it is poor and potentially dangerous code.
+**Code exists primarily to convey a technical solution to other people's minds**. If it fails to do that then it is poor and potentially dangerous code.
 
 The main implications of this are:
 
