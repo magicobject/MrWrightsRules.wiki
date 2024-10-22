@@ -1,4 +1,4 @@
-# Rule 2
+# Rule 3
 
 ## Code for other people not just for the solution
 

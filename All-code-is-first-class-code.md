@@ -1,3 +1,9 @@
+---
+noteId: "3a790030909511ef80c23f22dd35b0d4"
+tags: []
+
+---
+
 # Rule 2
 
 ## All code is first-class code, so make it easy for other people to read
