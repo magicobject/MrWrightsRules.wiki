@@ -12,8 +12,11 @@ The main implications of this are:
 
 1. The application code and the test code work together, so it must be just as easy to understand the application code as the test code. That means that you should apply professional best practice to ALL code.
 1. Use all means possible to clearly convey what you are trying to do to the reader.
+1. Under NO CIRCUMSTANCE should you leave any doubt as to your intent in the minds of the reader of the code.
+1. Non-technical people should be able to read your code and have a clear idea of what it does.
 
 ## All code is first class code. Test Code is Code => Test Code is first class code
+
 Your test code should always be of the same quality as any other code. It should be easy to understand with good naming that describes the behaviour of the system under test.
 
 * Code tends to be write-optimised - but it *should* be read-optimised.
