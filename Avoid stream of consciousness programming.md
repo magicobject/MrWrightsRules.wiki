@@ -1,3 +1,9 @@
+---
+noteId: "7665a2f096a411efacb3c9c239a40fbb"
+tags: []
+
+---
+
 # Rule 4
 
 ## Avoid Stream of Consciousness Programming
