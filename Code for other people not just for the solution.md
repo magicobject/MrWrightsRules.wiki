@@ -41,3 +41,10 @@ Use DocBlocks to explain the purpose and context of the source file and the purp
 
 * Code is read far more frequently than it is written so make it easy to read and understand
 * Give some external frame of reference apart from the executable code to explain your intent - never leave another developer thinking "What did the author(s) really intend"
+
+### Corollory - Avoid Stream of Consciousness Programming
+
+Firstly a warning - some people take this to mean a sort of hypnotic state where after you've been programming for a while you start automatically putting stuff in the right place. Thats absolutely not what I mean here.
+
+Stream of Consciousness Programming is where the developer just pours out their thoughts into the code editor with no prior consideration of intent. The effect for other developers, when reading such code, is rather like being transported into someone else's dream. You will see cleear problems and disconnects in thinking. Boundary conditions will not be handled well. There will be little thought as to failure modes. You will find yourself asking what their intention was. Then things get worse, since you can't figure out their, intention you start asking what was going through their mind. Then things get worse as you realise that there was very little going through their mind. The things get worse as you realise the code is in production and doing something that does not have a strong definition. Any change to the code will make things worse. The only thing to do is to rewrite the code, if only you could figure out what it was intended to do in the first place.
+

@@ -1,4 +1,4 @@
-# Rule 2
+# Rule 2 - Read-optimise your code
 
 ## All code is first-class code, so make it easy for other people to read
 
