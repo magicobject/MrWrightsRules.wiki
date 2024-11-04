@@ -19,6 +19,8 @@ The main implications of this are:
 
 Your test code should always be of the same quality as any other code. It should be easy to understand with good naming that describes the behaviour of the system under test.
 
+## Summary
+
 * You never hear a concert violinist scratching out a tune. Make it your professional practice to always produce your best work which feeds your intent clearly into the reader's mind
 * Code tends to be write-optimised - but it *must* be read-optimised
 * Write-optimised code is the result of poor professional practice and is a nest of technical debt and future problems

@@ -14,4 +14,6 @@ Stream of Subconsciousness Programming, is where the developer just pours out th
 
 A Stream of Subconsciousness Programmer is a "/ 10" programmer - i.e. they can easily keep a lot of good developers busy permanently.
 
+## Summary
+
 If you have a Stream of Subonscoiusness Programmer on your team you are in deep trouble.

@@ -14,8 +14,12 @@ The developer leads by being an exemplar of professional practice.
 
 Instead of running around like headless chickens the tester/testers should be contributing to the product backlog and estimation including all testing requirements, and signing off releases with any minimally required manual testing.
 
+## Summary
+
 * There are no shortcuts - just do the job properly
 * Every time you take a shortcut you make the journey longer and delivery more risky
-* If you really must take a shortcut be sure to document it and place it on your team's Tech Debt backlog
+* If you really must take a shortcut be sure to document it and place it on your team's Technical Debt backlog
+* Do not just add a TODO in the code - capture the technical debt in your backlog so it is visible outside of the code base
 * _Always_ produce your best work, to the highest standards, so your best work becomes muscle memory. This will prevent you from creating oceans of technical debt
 * The developer leads by being an exemplar of professional practice
+* Applying good professional practice is the fastest path to delivery

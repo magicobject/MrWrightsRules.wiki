@@ -20,7 +20,11 @@ If you don't program with intent your source files are just a stream of your con
 
 ### More on DocBlocks
 
-Use DocBlocks to explain the purpose and context of the source file and the purpose of each class/method along with parameters, return types, exceptions etc.
+DocBlocks are excellent containers for explaining your intent. Use DocBlocks to explain the purpose and context of the source file and the purpose of each class/method along with parameters, return types, exceptions etc.
+
+If you are struggling to name something, start with a comment or DocBlock and include a description of what your intent is then concetina this into a first attempt at a name then iterate. Take your time: naming things well is an acquired skill. Remember the name has to communicate your intent clearly to the reader.
+
+Most IDEs help you to create good DocBlocks with minimal effort.
 
 ### More ways to code for other people
 
@@ -37,14 +41,9 @@ Use DocBlocks to explain the purpose and context of the source file and the purp
 1. Make sure code is lint-clean (i.e. run ESLint)
 1. Apply the Scout principle: "Always leave the code base in a better state than you found it."
 
-### Remember
+## Summary
 
 * Code is read far more frequently than it is written so make it easy to read and understand
 * Give some external frame of reference apart from the executable code to explain your intent - never leave another developer thinking "What did the author(s) really intend"
-
-### Corollory - Avoid Stream of Consciousness Programming
-
-Firstly a warning - some people take this to mean a sort of hypnotic state where after you've been programming for a while you start automatically putting stuff in the right place. Thats absolutely not what I mean here.
-
-Stream of Consciousness Programming is where the developer just pours out their thoughts into the code editor with no prior consideration of intent. The effect for other developers, when reading such code, is rather like being transported into someone else's dream. You will see cleear problems and disconnects in thinking. Boundary conditions will not be handled well. There will be little thought as to failure modes. You will find yourself asking what their intention was. Then things get worse, since you can't figure out their, intention you start asking what was going through their mind. Then things get worse as you realise that there was very little going through their mind. The things get worse as you realise the code is in production and doing something that does not have a strong definition. Any change to the code will make things worse. The only thing to do is to rewrite the code, if only you could figure out what it was intended to do in the first place.
-
+* Make sure that non-programmers can understand your code
+* DocBlocks are excelent containers for intent
