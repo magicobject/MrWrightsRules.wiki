@@ -47,3 +47,4 @@ Most IDEs help you to create good DocBlocks with minimal effort.
 * Give some external frame of reference apart from the executable code to explain your intent - never leave another developer thinking "What did the author(s) really intend"
 * Make sure that non-programmers can understand your code
 * DocBlocks are excelent containers for intent
+* Name things based on what they do, not what they are composed of
